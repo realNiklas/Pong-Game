@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Game Hub</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(120deg, #e0eafc, #cfdef3);
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    h1 {
+      margin-bottom: 32px;
+      color: #1976d2;
+    }
+    .game-list {
+      display: flex;
+      gap: 32px;
+    }
+    .game-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+      padding: 24px 32px;
+      text-align: center;
+      transition: transform 0.2s;
+      cursor: pointer;
+    }
+    .game-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+    }
+    .game-title {
+      font-size: 1.3em;
+      color: #333;
+      margin-bottom: 12px;
+    }
+    .game-desc {
+      color: #666;
+      font-size: 1em;
+      margin-bottom: 18px;
+    }
+    .play-btn {
+      background: #1976d2;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      padding: 10px 24px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .play-btn:hover {
+      background: #1565c0;
+    }
+  </style>
+</head>
+<body>
+  <h1>Game Hub</h1>
+  <div class="game-list">
+    <div class="game-card">
+      <div class="game-title">Voxel World</div>
+      <div class="game-desc">Erkunde eine Minecraft-ähnliche Welt im Browser.</div>
+      <button class="play-btn" onclick="window.location.href='Minecraft-Web/index.html'">Spielen</button>
+    </div>
+    <div class="game-card">
+      <div class="game-title">Pong</div>
+      <div class="game-desc">Klassisches Pong-Spiel für zwei Spieler.</div>
+      <button class="play-btn" onclick="window.location.href='pong/pong.html'">Spielen</button>
+    </div>
+    <div class="game-card">
+      <div class="game-title">Snake</div>
+      <div class="game-desc">Fresse das Futter und wachse! Klassisches Snake-Spiel für alle Geräte.</div>
+      <button class="play-btn" onclick="window.location.href='Snake/index.html'">Spielen</button>
+    </div>
+  </div>
+  <div class="game-list" style="margin-top:32px;">
+    <div class="game-card">
+      <div class="game-title">Flappy Bird</div>
+      <div class="game-desc">Fliege durch die Röhren und erreiche den Highscore!</div>
+      <button class="play-btn" onclick="window.location.href='FlappyBird/index.html'">Spielen</button>
+    </div>
+  </div>
+  </div>
+</body>
+</html>

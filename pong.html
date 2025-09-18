@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Pong</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      background: #222;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      touch-action: none;
+    }
+    canvas {
+      background: #111;
+      border-radius: 16px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.4);
+      display: block;
+      margin: 0 auto;
+      touch-action: none;
+    }
+    .controls {
+      margin-top: 16px;
+      display: flex;
+      gap: 24px;
+      justify-content: center;
+    }
+    .btn {
+      background: #1976d2;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 12px 24px;
+      font-size: 1.1em;
+      cursor: pointer;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+      transition: background 0.2s;
+    }
+    .btn:active {
+      background: #1565c0;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="pong" width="480" height="320"></canvas>
+  <div class="controls">
+    <button class="btn" id="playerUp">▲</button>
+    <button class="btn" id="playerDown">▼</button>
+  </div>
+  <div id="status" style="margin-top:18px;color:#fff;font-size:1.2em;"></div>
+  <button class="btn" style="margin-top:24px;" onclick="window.location.href='index.html'">Zurück zum Game Hub</button>
+  <script src="pong.js"></script>
+</body>
+</html>
